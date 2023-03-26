@@ -6,7 +6,6 @@ Program synthesis aims to mechanize the task of programming. We built a PSMF sys
 ## How to install and run on Windows, Linux or Mac Operation Systems
 Please have a look at `PSMF-install-run-notes.pdf` file into the [code folder](https://github.com/PSMFg/APS-GA). We assume you have the Java™ Platform, Standard Edition Development Kit (JDK™) 6 or above installed in your computer.
 
-Here is a [short video](https://youtube.com/watch?v=1byhH31WIIw) showing how to install the system.
 ## Contact the authors
 You are more than welcome to Leave a message to the authors:
 * Alexandre Correia (alexandre.correia@ifsertaope.edu.br);
